@@ -14,3 +14,10 @@ Foram utilizados materiais em PDF disponibilizados para a atividade, selecionado
 ## Orientações fornecidas ao NotebookLM
 
 O NotebookLM foi orientado a atuar como assistente especializado em qualidade interna dos ovos, utilizando as fontes disponibilizadas, fundamentando as respostas nos materiais e indicando as referências utilizadas. Foi solicitado que não inventasse informações ou referências.
+## Perguntas realizadas
+
+As perguntas foram elaboradas para compreender os principais indicadores de qualidade interna dos ovos, seus métodos de avaliação e os fatores que influenciam essas características.
+
+## Respostas e referências
+
+As respostas foram analisadas com base nas fontes disponibilizadas no NotebookLM, conferindo as citações e verificando a correspondência com os documentos originais.
