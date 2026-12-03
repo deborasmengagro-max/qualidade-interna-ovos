@@ -11,3 +11,6 @@ Estudar a qualidade interna dos ovos, seus indicadores e métodos de avaliação
 ## Fontes utilizadas
 
 Foram utilizados materiais em PDF disponibilizados para a atividade, selecionados por sua relação direta com o tema Qualidade Interna dos Ovos.
+## Orientações fornecidas ao NotebookLM
+
+O NotebookLM foi orientado a atuar como assistente especializado em qualidade interna dos ovos, utilizando as fontes disponibilizadas, fundamentando as respostas nos materiais e indicando as referências utilizadas. Foi solicitado que não inventasse informações ou referências.
