@@ -8,3 +8,6 @@ Estudar a qualidade interna dos ovos, seus indicadores e métodos de avaliação
 ## Ferramentas utilizadas
 - NotebookLM
 - GitHub
+## Fontes utilizadas
+
+Foram utilizados materiais em PDF disponibilizados para a atividade, selecionados por sua relação direta com o tema Qualidade Interna dos Ovos.
