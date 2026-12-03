@@ -24,3 +24,39 @@ As respostas foram analisadas com base nas fontes disponibilizadas no NotebookLM
 ## Link do NotebookLM
 
 [ Acessar o notebook compartilhado ](COLE_AQUI_SEU_LINK)
+Perguntas e respostas realizadas no NotebookLM
+
+Pergunta 1 — Como o estresse térmico afeta a Unidade Haugh e a clara?
+
+Resposta:
+
+O estresse térmico afeta a Unidade Haugh e a clara (albúmen) por meio de alterações fisiológicas, metabólicas e na ingestão de alimento das poedeiras.
+
+Alterações fisiológicas:
+
+- Hiperventilação e alcalose respiratória.
+- Redução da ingestão de nutrientes e possível prejuízo à síntese de proteínas.
+- Alterações no consumo de água e na viscosidade do albúmen.
+
+Impactos na qualidade interna:
+
+- Redução da altura do albúmen denso.
+- Redução da Unidade Haugh em condições de estresse térmico contínuo ou crônico.
+- Em situações de exposição curta ou cíclica, a Unidade Haugh pode não apresentar alteração estatisticamente significativa.
+
+Fontes utilizadas: inserir os títulos dos artigos citados nessa resposta.
+
+Pergunta 2 — Quais são as diferenças de qualidade entre linhagens?
+
+Resposta:
+
+As pesquisas apresentadas pelo NotebookLM indicam diferenças entre linhagens quanto à Unidade Haugh, altura do albúmen, qualidade da casca, características da gema, conservação do frescor e tolerância ao estresse térmico.
+
+Principais comparações:
+
+- Lohmann LSL Classic e Lohmann Sandy: diferenças na qualidade do albúmen, casca, gema e incidência de manchas de sangue e carne.
+- Hy-Line W-36 e Bovans White: diferenças na qualidade do albúmen durante o armazenamento e na resistência da membrana vitelínica.
+- Dekalb White e Hy-Line W-36: diferenças nas correlações entre condições térmicas e parâmetros de qualidade da casca.
+- Linhagens comerciais e locais/adaptadas: a revisão citada aponta diferenças de tolerância ao estresse térmico.
+
+Fontes utilizadas: Effects of Age, Housing Environment, and Strain on Physical Egg Quality Parameters of Laying Hens. Effect of Testing Temperature on Internal Egg Quality Measurements. Revista Brasileira de Ciência Avícola. Integrated Stress Physiology and Mitigation Strategies for Heat Stress in Layer Chickens—Review.
