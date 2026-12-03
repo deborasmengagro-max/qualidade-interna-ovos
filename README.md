@@ -21,3 +21,6 @@ As perguntas foram elaboradas para compreender os principais indicadores de qual
 ## Respostas e referências
 
 As respostas foram analisadas com base nas fontes disponibilizadas no NotebookLM, conferindo as citações e verificando a correspondência com os documentos originais.
+## Link do NotebookLM
+
+[ Acessar o notebook compartilhado ](COLE_AQUI_SEU_LINK)
