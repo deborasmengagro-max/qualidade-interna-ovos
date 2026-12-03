@@ -23,7 +23,7 @@ As perguntas foram elaboradas para compreender os principais indicadores de qual
 As respostas foram analisadas com base nas fontes disponibilizadas no NotebookLM, conferindo as citações e verificando a correspondência com os documentos originais.
 ## Link do NotebookLM
 
-[ Acessar o notebook compartilhado ](COLE_AQUI_SEU_LINK)
+[ Acessar o notebook compartilhado ](https://notebook.google.com/notebook/15394ec9-81a0-4fff-91b6-ba851f109a7a?utm_source=chatgpt.com)
 Perguntas e respostas realizadas no NotebookLM
 
 Pergunta 1 — Como o estresse térmico afeta a Unidade Haugh e a clara?
